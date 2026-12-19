@@ -58,10 +58,8 @@ docs-sdk/
 | [v0.2.4-dev](https://github.com/nemorixgroup/Hedera-Knowledge-Base/blob/main/docs-sdk/phase-3/v0.2.4-dev/README.md) | NFT support | ✅ Done |
 | [v0.2.5-dev](https://github.com/nemorixgroup/Hedera-Knowledge-Base/blob/main/docs-sdk/phase-3/v0.2.5-dev/README.md) | KYC and freeze | ✅ Done |
 | [v0.2.6-dev](https://github.com/nemorixgroup/Hedera-Knowledge-Base/blob/main/docs-sdk/phase-3/v0.2.6-dev/README.md) | Token queries | ✅ Done |
-| v0.2.7-dev | Custom fees | 🔄 Next |
-| v0.2.8-dev | Token classes reorganization (no API change) | ⏳ Pending |
-
-## Phase 4: Mirror Node + HCS
+| [v0.2.7-dev](https://github.com/nemorixgroup/Hedera-Knowledge-Base/tree/main/docs-sdk/phase-3/v0.2.7-dev) | Custom fees | ✅ Done |
+| v0.2.8-dev | Token classes reorganization (no API change) | 🔄 Next |
 
 ## Phase 4: Mirror Node + HCS
 
